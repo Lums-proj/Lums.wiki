@@ -5,6 +5,6 @@ Welcome to the Lums wiki.
 ## Guides
 
 * [[Installing]]
-* [[Getting Started (Manual)]]
 * [[Getting Started (Generator)]]
+* [[Getting Started (Manual)]]
 * [[Contributing]]
